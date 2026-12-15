@@ -8,8 +8,8 @@ Questions or problems? Write to [saunaflip@s88s.me](mailto:saunaflip@s88s.me).
 
 ## How do I start a session?
 
-Set your sauna time, rest time and rounds, then turn your phone sideways – or tap "Turn phone sideways to
-start". After a 10-second shuffle the countdown starts.
+Set your sauna time, rest time and rounds, then tap the start button at the bottom of the screen. After a
+10-second shuffle the countdown starts.
 
 ## How do I pause?
 
