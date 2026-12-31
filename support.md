@@ -28,12 +28,13 @@ ring that fills over the session. The full timer comes back when the other activ
 
 ## How do I log a session to Apple Health?
 
-Tap "Log to Apple Health" on the "Session complete" screen, or later in History. If iOS asks, allow Sauna Flip
-to write workouts (Settings › Health › Data Access & Devices › Sauna Flip).
+Tap "Log to Apple Health" on the "Session complete" screen, or later in History. If iOS asks, allow Löyly
+to write workouts and Mindful Minutes (Settings › Health › Data Access & Devices › Löyly). Breathing minutes are
+saved as Mindful Minutes.
 
 ## How do I delete a session?
 
 In History, swipe left on a session (or long-press it) and choose Delete. If the session was logged to Apple
-Health, you can delete the workout there as well.
+Health, you can delete the workout and its Mindful Minutes there as well.
 
 [Back to Sauna Flip Timer](./)
